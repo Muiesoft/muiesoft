@@ -1,14 +1,14 @@
 [
   {
-    "id": "lh-ghiseul-ro-2026-11-30",
+    "id": "lh-ghiseul-ro-2026-12-07",
     "serviceSlug": "ghiseul-ro",
     "url": "https://www.ghiseul.ro",
-    "fetchedAt": "2026-11-30T17:23:01.490Z",
+    "fetchedAt": "2026-12-07T17:30:12.143Z",
     "tool": "lighthouse",
-    "toolVersion": "13.6.0",
+    "toolVersion": "13.7.0",
     "formFactor": "mobile",
     "scores": {
-      "performance": 80,
+      "performance": 69,
       "accessibility": 93,
       "bestPractices": 96,
       "seo": 50
@@ -48,17 +48,17 @@
     "note": "Snapshot Lighthouse one-off (mobile default). Nu este scor Muie Index complet, nu este uptime, nu înlocuiește estimarea din catalog."
   },
   {
-    "id": "lh-onrc-ro-2026-11-30",
+    "id": "lh-onrc-ro-2026-12-07",
     "serviceSlug": "onrc-ro",
     "url": "https://www.onrc.ro",
-    "fetchedAt": "2026-11-30T17:25:39.132Z",
+    "fetchedAt": "2026-12-07T17:32:52.342Z",
     "tool": "lighthouse",
-    "toolVersion": "13.6.0",
+    "toolVersion": "13.7.0",
     "formFactor": "mobile",
     "scores": {
       "performance": 100,
-      "accessibility": 79,
-      "bestPractices": 96,
+      "accessibility": 71,
+      "bestPractices": 92,
       "seo": 82
     },
     "note": "Snapshot Lighthouse one-off (mobile default). Nu este scor Muie Index complet, nu este uptime, nu înlocuiește estimarea din catalog."
@@ -80,15 +80,15 @@
     "note": "Snapshot Lighthouse one-off (mobile default). Nu este scor Muie Index complet, nu este uptime, nu înlocuiește estimarea din catalog."
   },
   {
-    "id": "lh-cnpp-ro-2026-11-30",
+    "id": "lh-cnpp-ro-2026-12-07",
     "serviceSlug": "cnpp-ro",
     "url": "https://www.cnpp.ro",
-    "fetchedAt": "2026-11-30T17:28:11.899Z",
+    "fetchedAt": "2026-12-07T17:35:28.326Z",
     "tool": "lighthouse",
-    "toolVersion": "13.6.0",
+    "toolVersion": "13.7.0",
     "formFactor": "mobile",
     "scores": {
-      "performance": 97,
+      "performance": 96,
       "accessibility": 95,
       "bestPractices": 81,
       "seo": 100
@@ -96,15 +96,15 @@
     "note": "Snapshot Lighthouse one-off (mobile default). Nu este scor Muie Index complet, nu este uptime, nu înlocuiește estimarea din catalog."
   },
   {
-    "id": "lh-portal-just-ro-2026-11-30",
+    "id": "lh-portal-just-ro-2026-12-07",
     "serviceSlug": "portal-just-ro",
     "url": "https://portal.just.ro",
-    "fetchedAt": "2026-11-30T17:28:28.485Z",
+    "fetchedAt": "2026-12-07T17:35:47.159Z",
     "tool": "lighthouse",
-    "toolVersion": "13.6.0",
+    "toolVersion": "13.7.0",
     "formFactor": "mobile",
     "scores": {
-      "performance": 85,
+      "performance": 74,
       "accessibility": 93,
       "bestPractices": 96,
       "seo": 45
@@ -128,15 +128,15 @@
     "note": "Snapshot Lighthouse one-off (mobile default). Nu este scor Muie Index complet, nu este uptime, nu înlocuiește estimarea din catalog."
   },
   {
-    "id": "lh-edirect-e-guvernare-2026-11-30",
+    "id": "lh-edirect-e-guvernare-2026-12-07",
     "serviceSlug": "edirect-e-guvernare",
     "url": "https://edirect.e-guvernare.ro",
-    "fetchedAt": "2026-11-30T17:29:00.722Z",
+    "fetchedAt": "2026-12-07T17:36:24.827Z",
     "tool": "lighthouse",
-    "toolVersion": "13.6.0",
+    "toolVersion": "13.7.0",
     "formFactor": "mobile",
     "scores": {
-      "performance": 53,
+      "performance": 45,
       "accessibility": 81,
       "bestPractices": 88,
       "seo": 83
@@ -160,31 +160,31 @@
     "note": "Snapshot Lighthouse one-off (mobile default). Nu este scor Muie Index complet, nu este uptime, nu înlocuiește estimarea din catalog."
   },
   {
-    "id": "lh-ancpi-ro-2026-11-30",
+    "id": "lh-ancpi-ro-2026-12-07",
     "serviceSlug": "ancpi-ro",
     "url": "https://www.ancpi.ro",
-    "fetchedAt": "2026-11-30T17:29:18.509Z",
+    "fetchedAt": "2026-12-07T17:36:45.713Z",
     "tool": "lighthouse",
-    "toolVersion": "13.6.0",
+    "toolVersion": "13.7.0",
     "formFactor": "mobile",
     "scores": {
-      "performance": 100,
-      "accessibility": 95,
-      "bestPractices": 96,
-      "seo": 92
+      "performance": 98,
+      "accessibility": 100,
+      "bestPractices": 100,
+      "seo": 100
     },
     "note": "Snapshot Lighthouse one-off (mobile default). Nu este scor Muie Index complet, nu este uptime, nu înlocuiește estimarea din catalog."
   },
   {
-    "id": "lh-hub-mai-2026-11-30",
+    "id": "lh-hub-mai-2026-12-07",
     "serviceSlug": "hub-mai",
     "url": "https://hub.mai.gov.ro",
-    "fetchedAt": "2026-11-30T17:31:54.042Z",
+    "fetchedAt": "2026-12-07T17:39:23.630Z",
     "tool": "lighthouse",
-    "toolVersion": "13.6.0",
+    "toolVersion": "13.7.0",
     "formFactor": "mobile",
     "scores": {
-      "performance": 53,
+      "performance": 54,
       "accessibility": 85,
       "bestPractices": 100,
       "seo": 75
@@ -192,15 +192,15 @@
     "note": "Snapshot Lighthouse one-off (mobile default). Nu este scor Muie Index complet, nu este uptime, nu înlocuiește estimarea din catalog."
   },
   {
-    "id": "lh-mfinante-gov-ro-2026-11-30",
+    "id": "lh-mfinante-gov-ro-2026-12-07",
     "serviceSlug": "mfinante-gov-ro",
     "url": "https://mfinante.gov.ro",
-    "fetchedAt": "2026-11-30T17:32:18.852Z",
+    "fetchedAt": "2026-12-07T17:39:47.181Z",
     "tool": "lighthouse",
-    "toolVersion": "13.6.0",
+    "toolVersion": "13.7.0",
     "formFactor": "mobile",
     "scores": {
-      "performance": 55,
+      "performance": 52,
       "accessibility": 82,
       "bestPractices": 96,
       "seo": 69
@@ -208,15 +208,15 @@
     "note": "Snapshot Lighthouse one-off (mobile default). Nu este scor Muie Index complet, nu este uptime, nu înlocuiește estimarea din catalog."
   },
   {
-    "id": "lh-econsulat-ro-2026-11-30",
+    "id": "lh-econsulat-ro-2026-12-07",
     "serviceSlug": "econsulat-ro",
     "url": "https://www.econsulat.ro",
-    "fetchedAt": "2026-11-30T17:32:33.176Z",
+    "fetchedAt": "2026-12-07T17:40:04.501Z",
     "tool": "lighthouse",
-    "toolVersion": "13.6.0",
+    "toolVersion": "13.7.0",
     "formFactor": "mobile",
     "scores": {
-      "performance": 54,
+      "performance": 51,
       "accessibility": 86,
       "bestPractices": 100,
       "seo": 75
@@ -224,15 +224,15 @@
     "note": "Snapshot Lighthouse one-off (mobile default). Nu este scor Muie Index complet, nu este uptime, nu înlocuiește estimarea din catalog."
   },
   {
-    "id": "lh-anofm-ro-2026-11-30",
+    "id": "lh-anofm-ro-2026-12-07",
     "serviceSlug": "anofm-ro",
     "url": "https://www.anofm.ro",
-    "fetchedAt": "2026-11-30T17:32:50.845Z",
+    "fetchedAt": "2026-12-07T17:40:25.197Z",
     "tool": "lighthouse",
-    "toolVersion": "13.6.0",
+    "toolVersion": "13.7.0",
     "formFactor": "mobile",
     "scores": {
-      "performance": 57,
+      "performance": 52,
       "accessibility": 88,
       "bestPractices": 77,
       "seo": 92
@@ -240,15 +240,15 @@
     "note": "Snapshot Lighthouse one-off (mobile default). Nu este scor Muie Index complet, nu este uptime, nu înlocuiește estimarea din catalog."
   },
   {
-    "id": "lh-reges-online-2026-11-30",
+    "id": "lh-reges-online-2026-12-07",
     "serviceSlug": "reges-online",
     "url": "https://reges.inspectiamuncii.ro",
-    "fetchedAt": "2026-11-30T17:33:14.216Z",
+    "fetchedAt": "2026-12-07T17:40:58.036Z",
     "tool": "lighthouse",
-    "toolVersion": "13.6.0",
+    "toolVersion": "13.7.0",
     "formFactor": "mobile",
     "scores": {
-      "performance": 64,
+      "performance": 44,
       "accessibility": 85,
       "bestPractices": 100,
       "seo": 82
@@ -256,15 +256,15 @@
     "note": "Snapshot Lighthouse one-off (mobile default). Nu este scor Muie Index complet, nu este uptime, nu înlocuiește estimarea din catalog."
   },
   {
-    "id": "lh-e-licitatie-ro-2026-11-30",
+    "id": "lh-e-licitatie-ro-2026-12-07",
     "serviceSlug": "e-licitatie-ro",
     "url": "https://www.e-licitatie.ro",
-    "fetchedAt": "2026-11-30T17:33:32.353Z",
+    "fetchedAt": "2026-12-07T17:41:21.045Z",
     "tool": "lighthouse",
-    "toolVersion": "13.6.0",
+    "toolVersion": "13.7.0",
     "formFactor": "mobile",
     "scores": {
-      "performance": 3,
+      "performance": 2,
       "accessibility": 82,
       "bestPractices": 81,
       "seo": 91
@@ -304,15 +304,15 @@
     "note": "Snapshot Lighthouse one-off (mobile default). Nu este scor Muie Index complet, nu este uptime, nu înlocuiește estimarea din catalog."
   },
   {
-    "id": "lh-monitorul-oficial-2026-11-30",
+    "id": "lh-monitorul-oficial-2026-12-07",
     "serviceSlug": "monitorul-oficial",
     "url": "https://www.monitoruloficial.ro",
-    "fetchedAt": "2026-11-30T17:36:22.771Z",
+    "fetchedAt": "2026-12-07T17:44:16.464Z",
     "tool": "lighthouse",
-    "toolVersion": "13.6.0",
+    "toolVersion": "13.7.0",
     "formFactor": "mobile",
     "scores": {
-      "performance": 54,
+      "performance": 36,
       "accessibility": 90,
       "bestPractices": 88,
       "seo": 100
@@ -336,31 +336,31 @@
     "note": "Snapshot Lighthouse one-off (mobile default). Nu este scor Muie Index complet, nu este uptime, nu înlocuiește estimarea din catalog."
   },
   {
-    "id": "lh-primaria-cluj-napoca-2026-11-30",
+    "id": "lh-primaria-cluj-napoca-2026-12-07",
     "serviceSlug": "primaria-cluj-napoca",
     "url": "https://primariaclujnapoca.ro",
-    "fetchedAt": "2026-11-30T17:39:01.206Z",
+    "fetchedAt": "2026-12-07T17:47:00.507Z",
     "tool": "lighthouse",
-    "toolVersion": "13.6.0",
+    "toolVersion": "13.7.0",
     "formFactor": "mobile",
     "scores": {
-      "performance": 53,
+      "performance": 38,
       "accessibility": 87,
-      "bestPractices": 77,
+      "bestPractices": 73,
       "seo": 92
     },
     "note": "Snapshot Lighthouse one-off (mobile default). Nu este scor Muie Index complet, nu este uptime, nu înlocuiește estimarea din catalog."
   },
   {
-    "id": "lh-primaria-oradea-2026-11-30",
+    "id": "lh-primaria-oradea-2026-12-07",
     "serviceSlug": "primaria-oradea",
     "url": "https://www.oradea.ro",
-    "fetchedAt": "2026-11-30T17:39:18.015Z",
+    "fetchedAt": "2026-12-07T17:47:18.322Z",
     "tool": "lighthouse",
-    "toolVersion": "13.6.0",
+    "toolVersion": "13.7.0",
     "formFactor": "mobile",
     "scores": {
-      "performance": 84,
+      "performance": 75,
       "accessibility": 93,
       "bestPractices": 96,
       "seo": 40
@@ -368,15 +368,15 @@
     "note": "Snapshot Lighthouse one-off (mobile default). Nu este scor Muie Index complet, nu este uptime, nu înlocuiește estimarea din catalog."
   },
   {
-    "id": "lh-primaria-timisoara-2026-11-30",
+    "id": "lh-primaria-timisoara-2026-12-07",
     "serviceSlug": "primaria-timisoara",
     "url": "https://www.primariatm.ro",
-    "fetchedAt": "2026-11-30T17:39:30.743Z",
+    "fetchedAt": "2026-12-07T17:47:32.479Z",
     "tool": "lighthouse",
-    "toolVersion": "13.6.0",
+    "toolVersion": "13.7.0",
     "formFactor": "mobile",
     "scores": {
-      "performance": 92,
+      "performance": 94,
       "accessibility": 95,
       "bestPractices": 100,
       "seo": 100
@@ -384,15 +384,15 @@
     "note": "Snapshot Lighthouse one-off (mobile default). Nu este scor Muie Index complet, nu este uptime, nu înlocuiește estimarea din catalog."
   },
   {
-    "id": "lh-primaria-iasi-2026-11-30",
+    "id": "lh-primaria-iasi-2026-12-07",
     "serviceSlug": "primaria-iasi",
     "url": "https://www.primaria-iasi.ro",
-    "fetchedAt": "2026-11-30T17:39:56.345Z",
+    "fetchedAt": "2026-12-07T17:48:18.549Z",
     "tool": "lighthouse",
-    "toolVersion": "13.6.0",
+    "toolVersion": "13.7.0",
     "formFactor": "mobile",
     "scores": {
-      "performance": 58,
+      "performance": 51,
       "accessibility": 79,
       "bestPractices": 73,
       "seo": 92
@@ -400,15 +400,15 @@
     "note": "Snapshot Lighthouse one-off (mobile default). Nu este scor Muie Index complet, nu este uptime, nu înlocuiește estimarea din catalog."
   },
   {
-    "id": "lh-primaria-brasov-2026-11-30",
+    "id": "lh-primaria-brasov-2026-12-07",
     "serviceSlug": "primaria-brasov",
     "url": "https://www.brasovcity.ro",
-    "fetchedAt": "2026-11-30T17:40:17.527Z",
+    "fetchedAt": "2026-12-07T17:48:44.669Z",
     "tool": "lighthouse",
-    "toolVersion": "13.6.0",
+    "toolVersion": "13.7.0",
     "formFactor": "mobile",
     "scores": {
-      "performance": 57,
+      "performance": 46,
       "accessibility": 79,
       "bestPractices": 88,
       "seo": 100
@@ -416,15 +416,15 @@
     "note": "Snapshot Lighthouse one-off (mobile default). Nu este scor Muie Index complet, nu este uptime, nu înlocuiește estimarea din catalog."
   },
   {
-    "id": "lh-primaria-sibiu-2026-11-30",
+    "id": "lh-primaria-sibiu-2026-12-07",
     "serviceSlug": "primaria-sibiu",
     "url": "https://www.sibiu.ro",
-    "fetchedAt": "2026-11-30T17:40:36.386Z",
+    "fetchedAt": "2026-12-07T17:49:12.321Z",
     "tool": "lighthouse",
-    "toolVersion": "13.6.0",
+    "toolVersion": "13.7.0",
     "formFactor": "mobile",
     "scores": {
-      "performance": 67,
+      "performance": 63,
       "accessibility": 90,
       "bestPractices": 69,
       "seo": 92
@@ -432,15 +432,15 @@
     "note": "Snapshot Lighthouse one-off (mobile default). Nu este scor Muie Index complet, nu este uptime, nu înlocuiește estimarea din catalog."
   },
   {
-    "id": "lh-pmb-bucuresti-2026-11-30",
+    "id": "lh-pmb-bucuresti-2026-12-07",
     "serviceSlug": "pmb-bucuresti",
     "url": "https://www.pmb.ro",
-    "fetchedAt": "2026-11-30T17:40:59.330Z",
+    "fetchedAt": "2026-12-07T17:49:42.456Z",
     "tool": "lighthouse",
-    "toolVersion": "13.6.0",
+    "toolVersion": "13.7.0",
     "formFactor": "mobile",
     "scores": {
-      "performance": 46,
+      "performance": 35,
       "accessibility": 62,
       "bestPractices": 96,
       "seo": 67
@@ -448,15 +448,15 @@
     "note": "Snapshot Lighthouse one-off (mobile default). Nu este scor Muie Index complet, nu este uptime, nu înlocuiește estimarea din catalog."
   },
   {
-    "id": "lh-primaria-constanta-2026-11-30",
+    "id": "lh-primaria-constanta-2026-12-07",
     "serviceSlug": "primaria-constanta",
     "url": "https://www.primaria-constanta.ro",
-    "fetchedAt": "2026-11-30T17:41:22.473Z",
+    "fetchedAt": "2026-12-07T17:50:02.141Z",
     "tool": "lighthouse",
-    "toolVersion": "13.6.0",
+    "toolVersion": "13.7.0",
     "formFactor": "mobile",
     "scores": {
-      "performance": 59,
+      "performance": 66,
       "accessibility": 83,
       "bestPractices": 100,
       "seo": 77
@@ -464,15 +464,15 @@
     "note": "Snapshot Lighthouse one-off (mobile default). Nu este scor Muie Index complet, nu este uptime, nu înlocuiește estimarea din catalog."
   },
   {
-    "id": "lh-primaria-craiova-2026-11-30",
+    "id": "lh-primaria-craiova-2026-12-07",
     "serviceSlug": "primaria-craiova",
     "url": "https://www.primariacraiova.ro",
-    "fetchedAt": "2026-11-30T17:41:38.349Z",
+    "fetchedAt": "2026-12-07T17:50:20.892Z",
     "tool": "lighthouse",
-    "toolVersion": "13.6.0",
+    "toolVersion": "13.7.0",
     "formFactor": "mobile",
     "scores": {
-      "performance": 59,
+      "performance": 53,
       "accessibility": 67,
       "bestPractices": 88,
       "seo": 92
@@ -480,15 +480,15 @@
     "note": "Snapshot Lighthouse one-off (mobile default). Nu este scor Muie Index complet, nu este uptime, nu înlocuiește estimarea din catalog."
   },
   {
-    "id": "lh-primaria-galati-2026-11-30",
+    "id": "lh-primaria-galati-2026-12-07",
     "serviceSlug": "primaria-galati",
     "url": "https://www.primariagalati.ro",
-    "fetchedAt": "2026-11-30T17:42:00.256Z",
+    "fetchedAt": "2026-12-07T17:50:47.360Z",
     "tool": "lighthouse",
-    "toolVersion": "13.6.0",
+    "toolVersion": "13.7.0",
     "formFactor": "mobile",
     "scores": {
-      "performance": 60,
+      "performance": 63,
       "accessibility": 80,
       "bestPractices": 88,
       "seo": 100
