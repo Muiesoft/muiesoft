@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TILTROOM</title>
+  <link rel="icon" href="/tiltroom/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/tiltroom/favicon.ico" sizes="any">
+  <link rel="stylesheet" href="/tiltroom/app.css">
+</head>
+<body>
+  <div id="tiltroom">
+    <div class="sky" aria-hidden="true">
+      <div class="orb orb-a"></div>
+      <div class="orb orb-b"></div>
+      <div class="grid"></div>
+      <canvas id="dust"></canvas>
+    </div>
+    <button class="mute" id="mute" type="button" aria-label="Mute">Sound on</button>
+
+    <main id="lobby" class="lobby">
+      <details id="releases" hidden>
+        <summary id="checkpoint"></summary>
+        <ol id="releaseHistory" aria-label="Bot release history"></ol>
+      </details>
+      <p class="eyebrow">No-Limit Texas Hold'em</p>
+      <h1>TILTROOM</h1>
+      <p class="lede">Choose a table. Play until one stack remains.</p>
+      <p class="lede" id="loadState" hidden></p>
+      <div class="modes">
+        <button class="mode" data-mode="hu" type="button" aria-pressed="false">
+          <span class="mode-kicker">Cash</span>
+          <strong>Heads-up</strong>
+          <span>2 players · 100 bb · blinds 50/100</span>
+        </button>
+        <button class="mode" data-mode="six" type="button" aria-pressed="false">
+          <span class="mode-kicker">Sit and Go</span>
+          <strong>6-max</strong>
+          <span>6 players · 50 bb · rising blinds</span>
+        </button>
+      </div>
+      <button class="sit" id="sit" type="button" disabled>Sit down</button>
+    </main>
+
+    <main id="arena" class="arena hidden">
+      <header class="hud">
+        <button class="ghost" id="leave" type="button">Lobby</button>
+        <div class="hud-mid">
+          <span id="formatLabel">Heads-up</span>
+          <span id="handLabel">Hand 1</span>
+          <span id="blindLabel">50/100</span>
+        </div>
+        <div class="hud-pot">
+          <button class="ghost" id="pace" type="button">Fast</button>
+          <span>Pot</span>
+          <strong id="potLabel">0</strong>
+        </div>
+      </header>
+      <div class="stage">
+        <ol class="log" id="log" aria-label="Hand log"></ol>
+        <div class="felt" id="felt">
+          <div class="rail"></div>
+          <div class="board" id="board"></div>
+          <div class="pot-chip" id="potChip">0</div>
+          <div class="bets" id="bets"></div>
+          <div class="seats" id="seats"></div>
+        </div>
+      </div>
+      <div class="status" id="status">Waiting</div>
+      <div class="banner" id="banner"></div>
+      <div class="dock" id="dock"></div>
+      <p class="keys" id="keys">F fold · C check or call · 1-9 bet size · A all-in · Space skip</p>
+    </main>
+
+    <canvas id="fx"></canvas>
+    <div id="boom" class="boom hidden">
+      <p id="boomKicker"></p>
+      <h2 id="boomTitle"></h2>
+      <p id="boomSub"></p>
+      <p id="boomHint">Click to continue</p>
+    </div>
+
+    <div id="finale" class="finale hidden">
+      <p class="eyebrow" id="finaleKicker">Game over</p>
+      <h2 id="finaleTitle">Winner</h2>
+      <ol id="finaleOrder"></ol>
+      <div class="finale-actions">
+        <button class="sit" id="again" type="button">Play again</button>
+        <button class="ghost" id="home" type="button">Lobby</button>
+      </div>
+    </div>
+  </div>
+
+  <script>window.TILTROOM_BROWSER = true</script>
+  <script>window.TILTROOM_BASE = new URL('/tiltroom/', location.origin).href</script>
+  <script src="/tiltroom/base.js"></script>
+  <script src="/tiltroom/vendor/pyodide/pyodide.js"></script>
+  <script src="/tiltroom/vendor/ort/ort.wasm.min.js"></script>
+  <script src="/tiltroom/app.js"></script>
+  <script src="/tiltroom/engine.js"></script>
+</body>
+</html>

@@ -1,2 +1,19 @@
 /_next/static/*
   Cache-Control: public,max-age=31536000,immutable
+
+/tiltroom/vendor/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/tiltroom/vendor/pyodide/*.whl
+  Content-Type: application/octet-stream
+
+/tiltroom/vendor/wheels/*
+  Content-Type: application/octet-stream
+
+/tiltroom/model/*
+  Cache-Control: public, max-age=31536000, immutable
+  Content-Type: application/octet-stream
+
+/tiltroom/py/*
+  Cache-Control: public, max-age=31536000, immutable
+  Content-Type: application/octet-stream
