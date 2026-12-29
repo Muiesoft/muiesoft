@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T14:46:59.846Z",
+  "generatedAt": "2026-12-29T12:32:32.340Z",
   "tool": "muiesoft-probe",
   "origin": "github-actions",
   "note": "Probă HTTP: un GET per portal, IPv4 first, max 3 în paralel, 2 reîncercări pe eșec de transport. Runda zilnică e din GitHub Actions; origin=adhoc e o rulare în afara cronului. Semnal de disponibilitate, nu uptime și nu scor Muie Index. Verdicte: ok = 2xx/3xx; blocked = 403/429/503 (refuză clienți automați); tls = certificat neverificabil pentru clienți stricți; unreachable = timeout / RST / socket, nu e afirmație că cetățeanul nu deschide site-ul; down = DNS mort sau fără rută. Un snapshot Lighthouse existent previne down. Istoricul anterior a fost recitit cu aceste reguli (503/timeout ≠ down).",
@@ -9,32 +9,32 @@
       "url": "https://www.ghiseul.ro",
       "status": 403,
       "verdict": "blocked",
-      "latencyMs": 226,
-      "checkedAt": "2026-12-28T14:46:16.819Z"
+      "latencyMs": 208,
+      "checkedAt": "2026-12-29T12:31:46.212Z"
     },
     {
       "slug": "anaf-ro",
       "url": "https://www.anaf.ro",
       "status": 200,
       "verdict": "ok",
-      "latencyMs": 1724,
-      "checkedAt": "2026-12-28T14:46:16.853Z"
+      "latencyMs": 1376,
+      "checkedAt": "2026-12-29T12:31:46.255Z"
     },
     {
       "slug": "legislatie-just-ro",
       "url": "https://legislatie.just.ro",
       "status": 520,
       "verdict": "unreachable",
-      "latencyMs": 329,
-      "checkedAt": "2026-12-28T14:46:16.854Z"
+      "latencyMs": 356,
+      "checkedAt": "2026-12-29T12:31:46.256Z"
     },
     {
       "slug": "onrc-ro",
       "url": "https://www.onrc.ro",
       "status": 200,
       "verdict": "ok",
-      "latencyMs": 1203,
-      "checkedAt": "2026-12-28T14:46:17.046Z"
+      "latencyMs": 1177,
+      "checkedAt": "2026-12-29T12:31:46.421Z"
     },
     {
       "slug": "data-gov-ro",
@@ -42,24 +42,24 @@
       "status": 0,
       "verdict": "unreachable",
       "error": "UND_ERR_CONNECT_TIMEOUT",
-      "latencyMs": 10493,
-      "checkedAt": "2026-12-28T14:46:37.832Z"
+      "latencyMs": 10491,
+      "checkedAt": "2026-12-29T12:32:07.244Z"
     },
     {
       "slug": "cnpp-ro",
       "url": "https://www.cnpp.ro",
       "status": 200,
       "verdict": "ok",
-      "latencyMs": 1435,
-      "checkedAt": "2026-12-28T14:46:18.249Z"
+      "latencyMs": 1179,
+      "checkedAt": "2026-12-29T12:31:47.598Z"
     },
     {
       "slug": "portal-just-ro",
       "url": "https://portal.just.ro",
       "status": 403,
       "verdict": "blocked",
-      "latencyMs": 157,
-      "checkedAt": "2026-12-28T14:46:18.577Z"
+      "latencyMs": 133,
+      "checkedAt": "2026-12-29T12:31:47.631Z"
     },
     {
       "slug": "depabd",
@@ -67,8 +67,8 @@
       "status": 0,
       "verdict": "unreachable",
       "error": "ENOTFOUND",
-      "latencyMs": 483,
-      "checkedAt": "2026-12-28T14:46:18.735Z"
+      "latencyMs": 545,
+      "checkedAt": "2026-12-29T12:31:47.764Z"
     },
     {
       "slug": "edirect-e-guvernare",
@@ -76,24 +76,24 @@
       "status": 0,
       "verdict": "unreachable",
       "error": "UND_ERR_CONNECT_TIMEOUT",
-      "latencyMs": 10493,
-      "checkedAt": "2026-12-28T14:46:39.830Z"
+      "latencyMs": 10491,
+      "checkedAt": "2026-12-29T12:32:09.243Z"
     },
     {
       "slug": "cnas-ro",
       "url": "https://cnas.ro",
       "status": 503,
       "verdict": "blocked",
-      "latencyMs": 1040,
-      "checkedAt": "2026-12-28T14:46:19.684Z"
+      "latencyMs": 753,
+      "checkedAt": "2026-12-29T12:31:48.777Z"
     },
     {
       "slug": "ancpi-ro",
       "url": "https://www.ancpi.ro",
       "status": 200,
       "verdict": "ok",
-      "latencyMs": 232,
-      "checkedAt": "2026-12-28T14:46:20.725Z"
+      "latencyMs": 160,
+      "checkedAt": "2026-12-29T12:31:49.530Z"
     },
     {
       "slug": "epasapoarte-ro",
@@ -102,55 +102,55 @@
       "verdict": "unreachable",
       "error": "UND_ERR_CONNECT_TIMEOUT",
       "latencyMs": 10491,
-      "checkedAt": "2026-12-28T14:46:41.830Z"
+      "checkedAt": "2026-12-29T12:32:10.242Z"
     },
     {
       "slug": "hub-mai",
       "url": "https://hub.mai.gov.ro",
       "status": 200,
       "verdict": "ok",
-      "latencyMs": 1416,
-      "checkedAt": "2026-12-28T14:46:48.325Z"
+      "latencyMs": 1185,
+      "checkedAt": "2026-12-29T12:32:17.735Z"
     },
     {
       "slug": "mfinante-gov-ro",
       "url": "https://mfinante.gov.ro",
       "status": 200,
       "verdict": "ok",
-      "latencyMs": 4369,
-      "checkedAt": "2026-12-28T14:46:49.741Z"
+      "latencyMs": 2265,
+      "checkedAt": "2026-12-29T12:32:18.920Z"
     },
     {
       "slug": "econsulat-ro",
       "url": "https://www.econsulat.ro",
       "status": 200,
       "verdict": "ok",
-      "latencyMs": 1206,
-      "checkedAt": "2026-12-28T14:46:50.324Z"
+      "latencyMs": 1099,
+      "checkedAt": "2026-12-29T12:32:19.734Z"
     },
     {
       "slug": "anofm-ro",
       "url": "https://www.anofm.ro",
       "status": 200,
       "verdict": "ok",
-      "latencyMs": 4147,
-      "checkedAt": "2026-12-28T14:46:51.530Z"
+      "latencyMs": 1529,
+      "checkedAt": "2026-12-29T12:32:20.733Z"
     },
     {
       "slug": "reges-online",
       "url": "https://reges.inspectiamuncii.ro",
       "status": 200,
       "verdict": "ok",
-      "latencyMs": 632,
-      "checkedAt": "2026-12-28T14:46:52.321Z"
+      "latencyMs": 609,
+      "checkedAt": "2026-12-29T12:32:20.833Z"
     },
     {
       "slug": "e-licitatie-ro",
       "url": "https://www.e-licitatie.ro",
       "status": 200,
       "verdict": "ok",
-      "latencyMs": 1629,
-      "checkedAt": "2026-12-28T14:46:52.953Z"
+      "latencyMs": 1663,
+      "checkedAt": "2026-12-29T12:32:21.185Z"
     },
     {
       "slug": "drpciv-ro",
@@ -158,8 +158,8 @@
       "status": 0,
       "verdict": "unreachable",
       "error": "ENOTFOUND",
-      "latencyMs": 113,
-      "checkedAt": "2026-12-28T14:46:54.109Z"
+      "latencyMs": 127,
+      "checkedAt": "2026-12-29T12:32:21.442Z"
     },
     {
       "slug": "insse-ro",
@@ -167,16 +167,16 @@
       "status": 0,
       "verdict": "unreachable",
       "error": "ETIMEDOUT",
-      "latencyMs": 252,
-      "checkedAt": "2026-12-28T14:46:55.053Z"
+      "latencyMs": 308,
+      "checkedAt": "2026-12-29T12:32:22.288Z"
     },
     {
       "slug": "monitorul-oficial",
       "url": "https://www.monitoruloficial.ro",
       "status": 200,
       "verdict": "ok",
-      "latencyMs": 2830,
-      "checkedAt": "2026-12-28T14:46:54.582Z"
+      "latencyMs": 3241,
+      "checkedAt": "2026-12-29T12:32:22.263Z"
     },
     {
       "slug": "apia-org-ro",
@@ -184,88 +184,88 @@
       "status": 0,
       "verdict": "unreachable",
       "error": "ETIMEDOUT",
-      "latencyMs": 252,
-      "checkedAt": "2026-12-28T14:46:55.970Z"
+      "latencyMs": 250,
+      "checkedAt": "2026-12-29T12:32:23.362Z"
     },
     {
       "slug": "primaria-cluj-napoca",
       "url": "https://primariaclujnapoca.ro",
       "status": 200,
       "verdict": "ok",
-      "latencyMs": 992,
-      "checkedAt": "2026-12-28T14:46:55.678Z"
+      "latencyMs": 972,
+      "checkedAt": "2026-12-29T12:32:22.848Z"
     },
     {
       "slug": "primaria-oradea",
       "url": "https://www.oradea.ro",
       "status": 403,
       "verdict": "blocked",
-      "latencyMs": 166,
-      "checkedAt": "2026-12-28T14:46:56.222Z"
+      "latencyMs": 150,
+      "checkedAt": "2026-12-29T12:32:23.612Z"
     },
     {
       "slug": "primaria-timisoara",
       "url": "https://www.primariatm.ro",
       "status": 200,
       "verdict": "ok",
-      "latencyMs": 194,
-      "checkedAt": "2026-12-28T14:46:56.388Z"
+      "latencyMs": 178,
+      "checkedAt": "2026-12-29T12:32:23.762Z"
     },
     {
       "slug": "primaria-iasi",
       "url": "https://www.primaria-iasi.ro",
       "status": 200,
       "verdict": "ok",
-      "latencyMs": 1168,
-      "checkedAt": "2026-12-28T14:46:56.583Z"
+      "latencyMs": 1208,
+      "checkedAt": "2026-12-29T12:32:23.820Z"
     },
     {
       "slug": "primaria-brasov",
       "url": "https://www.brasovcity.ro",
       "status": 200,
       "verdict": "ok",
-      "latencyMs": 855,
-      "checkedAt": "2026-12-28T14:46:56.670Z"
+      "latencyMs": 881,
+      "checkedAt": "2026-12-29T12:32:23.940Z"
     },
     {
       "slug": "primaria-sibiu",
       "url": "https://www.sibiu.ro",
       "status": 200,
       "verdict": "ok",
-      "latencyMs": 1193,
-      "checkedAt": "2026-12-28T14:46:57.412Z"
+      "latencyMs": 1139,
+      "checkedAt": "2026-12-29T12:32:24.821Z"
     },
     {
       "slug": "pmb-bucuresti",
       "url": "https://www.pmb.ro",
       "status": 200,
       "verdict": "ok",
-      "latencyMs": 604,
-      "checkedAt": "2026-12-28T14:46:57.525Z"
+      "latencyMs": 777,
+      "checkedAt": "2026-12-29T12:32:25.027Z"
     },
     {
       "slug": "primaria-constanta",
       "url": "https://www.primaria-constanta.ro",
       "status": 200,
       "verdict": "ok",
-      "latencyMs": 709,
-      "checkedAt": "2026-12-28T14:46:57.751Z"
+      "latencyMs": 6831,
+      "checkedAt": "2026-12-29T12:32:25.503Z"
     },
     {
       "slug": "primaria-craiova",
       "url": "https://www.primariacraiova.ro",
       "status": 200,
       "verdict": "ok",
-      "latencyMs": 1425,
-      "checkedAt": "2026-12-28T14:46:58.129Z"
+      "latencyMs": 1422,
+      "checkedAt": "2026-12-29T12:32:25.804Z"
     },
     {
       "slug": "primaria-galati",
       "url": "https://www.primariagalati.ro",
       "status": 200,
       "verdict": "ok",
-      "latencyMs": 1381,
-      "checkedAt": "2026-12-28T14:46:58.460Z"
+      "latencyMs": 1232,
+      "checkedAt": "2026-12-29T12:32:25.960Z"
     },
     {
       "slug": "ancpi-eterra",
@@ -273,183 +273,11 @@
       "status": 0,
       "verdict": "down",
       "error": "ENOTFOUND",
-      "latencyMs": 120,
-      "checkedAt": "2026-12-28T14:46:58.604Z"
+      "latencyMs": 111,
+      "checkedAt": "2026-12-29T12:32:27.192Z"
     }
   ],
   "history": [
-    {
-      "date": "2026-09-28",
-      "up": 26,
-      "total": 32,
-      "services": {
-        "ghiseul-ro": [
-          403,
-          240,
-          "blocked"
-        ],
-        "anaf-ro": [
-          200,
-          966,
-          "ok"
-        ],
-        "legislatie-just-ro": [
-          0,
-          495,
-          "unreachable"
-        ],
-        "onrc-ro": [
-          200,
-          1186,
-          "ok"
-        ],
-        "data-gov-ro": [
-          0,
-          10493,
-          "unreachable"
-        ],
-        "cnpp-ro": [
-          200,
-          2161,
-          "ok"
-        ],
-        "portal-just-ro": [
-          0,
-          10494,
-          "unreachable"
-        ],
-        "depabd": [
-          200,
-          1134,
-          "ok"
-        ],
-        "edirect-e-guvernare": [
-          200,
-          2864,
-          "ok"
-        ],
-        "cnas-ro": [
-          503,
-          1578,
-          "blocked"
-        ],
-        "ancpi-ro": [
-          200,
-          210,
-          "ok"
-        ],
-        "epasapoarte-ro": [
-          0,
-          10491,
-          "unreachable"
-        ],
-        "hub-mai": [
-          200,
-          1496,
-          "ok"
-        ],
-        "mfinante-gov-ro": [
-          200,
-          3176,
-          "ok"
-        ],
-        "econsulat-ro": [
-          200,
-          1148,
-          "ok"
-        ],
-        "anofm-ro": [
-          200,
-          2166,
-          "ok"
-        ],
-        "reges-online": [
-          200,
-          707,
-          "ok"
-        ],
-        "e-licitatie-ro": [
-          200,
-          2067,
-          "ok"
-        ],
-        "drpciv-ro": [
-          200,
-          3501,
-          "ok"
-        ],
-        "insse-ro": [
-          0,
-          252,
-          "unreachable"
-        ],
-        "monitorul-oficial": [
-          200,
-          2117,
-          "ok"
-        ],
-        "apia-org-ro": [
-          0,
-          251,
-          "unreachable"
-        ],
-        "primaria-cluj-napoca": [
-          200,
-          1138,
-          "ok"
-        ],
-        "primaria-oradea": [
-          200,
-          3918,
-          "ok"
-        ],
-        "primaria-timisoara": [
-          200,
-          345,
-          "ok"
-        ],
-        "primaria-iasi": [
-          200,
-          3485,
-          "ok"
-        ],
-        "primaria-brasov": [
-          200,
-          1053,
-          "ok"
-        ],
-        "primaria-sibiu": [
-          200,
-          1429,
-          "ok"
-        ],
-        "pmb-bucuresti": [
-          200,
-          723,
-          "ok"
-        ],
-        "primaria-constanta": [
-          200,
-          1072,
-          "ok"
-        ],
-        "primaria-craiova": [
-          200,
-          1413,
-          "ok"
-        ],
-        "primaria-galati": [
-          200,
-          6925,
-          "ok"
-        ],
-        "ancpi-eterra": [
-          0,
-          159,
-          "down"
-        ]
-      }
-    },
     {
       "date": "2026-09-29",
       "up": 25,
@@ -15754,6 +15582,178 @@
         "ancpi-eterra": [
           0,
           120,
+          "down"
+        ]
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "up": 24,
+      "total": 32,
+      "services": {
+        "ghiseul-ro": [
+          403,
+          208,
+          "blocked"
+        ],
+        "anaf-ro": [
+          200,
+          1376,
+          "ok"
+        ],
+        "legislatie-just-ro": [
+          520,
+          356,
+          "unreachable"
+        ],
+        "onrc-ro": [
+          200,
+          1177,
+          "ok"
+        ],
+        "data-gov-ro": [
+          0,
+          10491,
+          "unreachable"
+        ],
+        "cnpp-ro": [
+          200,
+          1179,
+          "ok"
+        ],
+        "portal-just-ro": [
+          403,
+          133,
+          "blocked"
+        ],
+        "depabd": [
+          0,
+          545,
+          "unreachable"
+        ],
+        "edirect-e-guvernare": [
+          0,
+          10491,
+          "unreachable"
+        ],
+        "cnas-ro": [
+          503,
+          753,
+          "blocked"
+        ],
+        "ancpi-ro": [
+          200,
+          160,
+          "ok"
+        ],
+        "epasapoarte-ro": [
+          0,
+          10491,
+          "unreachable"
+        ],
+        "hub-mai": [
+          200,
+          1185,
+          "ok"
+        ],
+        "mfinante-gov-ro": [
+          200,
+          2265,
+          "ok"
+        ],
+        "econsulat-ro": [
+          200,
+          1099,
+          "ok"
+        ],
+        "anofm-ro": [
+          200,
+          1529,
+          "ok"
+        ],
+        "reges-online": [
+          200,
+          609,
+          "ok"
+        ],
+        "e-licitatie-ro": [
+          200,
+          1663,
+          "ok"
+        ],
+        "drpciv-ro": [
+          0,
+          127,
+          "unreachable"
+        ],
+        "insse-ro": [
+          0,
+          308,
+          "unreachable"
+        ],
+        "monitorul-oficial": [
+          200,
+          3241,
+          "ok"
+        ],
+        "apia-org-ro": [
+          0,
+          250,
+          "unreachable"
+        ],
+        "primaria-cluj-napoca": [
+          200,
+          972,
+          "ok"
+        ],
+        "primaria-oradea": [
+          403,
+          150,
+          "blocked"
+        ],
+        "primaria-timisoara": [
+          200,
+          178,
+          "ok"
+        ],
+        "primaria-iasi": [
+          200,
+          1208,
+          "ok"
+        ],
+        "primaria-brasov": [
+          200,
+          881,
+          "ok"
+        ],
+        "primaria-sibiu": [
+          200,
+          1139,
+          "ok"
+        ],
+        "pmb-bucuresti": [
+          200,
+          777,
+          "ok"
+        ],
+        "primaria-constanta": [
+          200,
+          6831,
+          "ok"
+        ],
+        "primaria-craiova": [
+          200,
+          1422,
+          "ok"
+        ],
+        "primaria-galati": [
+          200,
+          1232,
+          "ok"
+        ],
+        "ancpi-eterra": [
+          0,
+          111,
           "down"
         ]
       }
