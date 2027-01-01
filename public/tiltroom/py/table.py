@@ -266,7 +266,7 @@ class Session:
         ctx = dict(self.ctx())
         ctx['raises'] = min(self.raises, 8) / 8.0
         ctx['n_actions'] = N_ACTIONS
-        ctx['obs_dim'] = OBS_DIM
+        ctx['obs_dim'] = int(CFG.OBS_DIM)
         obs, mask = encode(self.state, local, ctx)
         greedy = self.mode == 'hu'
         return {

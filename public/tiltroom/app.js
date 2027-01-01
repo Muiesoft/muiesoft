@@ -33,14 +33,97 @@ const BET_M = {
   6: [[50, 62], [28, 64], [28, 42], [50, 28], [72, 42], [72, 64]],
 }
 
+function compact() {
+  return innerWidth <= 760 || innerHeight <= 500
+}
+
 function seatPos(n) {
-  return innerWidth <= 760 ? POS_M[n] : POS[n]
+  if (!compact()) return POS[n]
+  if (seatsEl.children.length === n && $('felt').clientHeight > 40) return compactPos(n)
+  return POS_M[n]
 }
 
 function betPos(n) {
-  if (innerWidth <= 760) return BET_M[n]
+  if (compact()) {
+    if (seatsEl.children.length === n && $('felt').clientHeight > 40) return compactBet(n)
+    return BET_M[n]
+  }
   if (innerHeight <= 800) return BET_S[n]
   return BET[n]
+}
+
+function compactPos(n) {
+  const felt = $('felt')
+  const w = Math.max(felt.clientWidth, 1)
+  const h = Math.max(felt.clientHeight, 1)
+  const hero = seatsEl.children[0]
+  const side = seatsEl.children[1] || hero
+  const hh = ((hero && hero.offsetHeight) || 118) / 2
+  const sw = ((side && side.offsetWidth) || 96) / 2
+  const sh = ((side && side.offsetHeight) || 88) / 2
+  const x = Math.min(22, Math.max(14, ((sw + 6) / w) * 100))
+  const top = Math.min(42, ((sh + 8) / h) * 100)
+  const bot = Math.max(58, 100 - ((hh + 8) / h) * 100)
+  const wide = w > h * 1.35
+  if (n === 2) {
+    if (wide && h < 170) return [[68, Math.min(bot, 64)], [32, Math.max(top, 36)]]
+    return [[50, bot], [50, top]]
+  }
+  if (wide) return [[50, bot], [x, bot], [x, top], [50, top], [100 - x, top], [100 - x, bot]]
+  const up = Math.max(top + 10, Math.min(34, top + (bot - top) * 0.28))
+  const dn = Math.min(bot - 10, Math.max(66, bot - (bot - top) * 0.28))
+  return [[50, bot], [x, dn], [x, up], [50, top], [100 - x, up], [100 - x, dn]]
+}
+
+function compactBet(n) {
+  const felt = $('felt')
+  const w = Math.max(felt.clientWidth, 1)
+  const h = Math.max(felt.clientHeight, 1)
+  return compactPos(n).map(([x, y], i) => {
+    const seat = seatsEl.children[i]
+    const hole = seat && seat.querySelector('.hole')
+    const sh = (seat && seat.offsetHeight) || 80
+    const sw = (seat && seat.offsetWidth) || 80
+    if (i === 0) return [50, Math.max(52, y - ((sh / 2 + 12) / h) * 100)]
+    if (n === 2 || i === 3) {
+      const by = Math.min(44, y + ((sh / 2 + 12) / h) * 100)
+      return [n === 2 || by >= 32 ? 60 : 50, by]
+    }
+    const holeY = y + ((((hole && hole.offsetTop) || 0) + ((hole && hole.offsetHeight) || 32) / 2 - sh / 2) / h) * 100
+    const inward = ((sw / 2 + 22) / w) * 100
+    return [x < 50 ? x + inward : x - inward, holeY]
+  })
+}
+
+function fitFelt() {
+  const felt = $('felt')
+  if (!compact()) {
+    felt.style.removeProperty('--cw')
+    felt.style.removeProperty('--ch')
+    felt.style.removeProperty('--seat')
+    return
+  }
+  const w = Math.max(felt.clientWidth, 1)
+  const h = Math.max(felt.clientHeight, 1)
+  const short = h < 220 || innerHeight <= 500
+  const cw = Math.max(18, Math.min(short ? 28 : 34, Math.round(Math.min(w / (w < 360 ? 13.6 : short ? 16 : 11.2), h / (short ? 9.2 : 6.8)))))
+  felt.style.setProperty('--cw', cw + 'px')
+  felt.style.setProperty('--ch', Math.round(cw * 1.44) + 'px')
+  const seat = Math.max(62, Math.min(short ? 96 : 108, Math.round(Math.min(w * (short ? 0.2 : w < 360 ? 0.24 : 0.26), h * (short ? 0.5 : 0.38)))))
+  felt.style.setProperty('--seat', seat + 'px')
+}
+
+function placeMute() {
+  const mute = $('mute')
+  const hud = document.querySelector('.hud')
+  if (compact() && !arena.classList.contains('hidden')) hud.append(mute)
+  else if (mute.parentElement !== root) root.insertBefore(mute, lobby)
+}
+
+function syncCompact() {
+  root.classList.toggle('compact', compact())
+  placeMute()
+  fitFelt()
 }
 
 function seatRole(n, i) {
@@ -445,7 +528,7 @@ function syncBoard(codes) {
 }
 
 function formatName(modeName) {
-  if (innerWidth <= 760) return modeName === 'six' ? '6-max' : 'Heads-up'
+  if (compact()) return modeName === 'six' ? '6-max' : 'Heads-up'
   return modeName === 'six' ? '6-max Sit and Go' : 'Heads-up cash'
 }
 
@@ -535,6 +618,7 @@ function ensureSeats(n) {
 
 function placeSeats() {
   if (!view) return
+  fitFelt()
   const pos = seatPos(view.n)
   const bets = betPos(view.n)
   ;[...seatsEl.children].forEach((el, i) => {
@@ -614,6 +698,7 @@ function render() {
     el.querySelector('.made').textContent = s.hero ? (s.made || '') : ''
     betsEl.children[i].textContent = s.bet ? money(s.bet) : ''
   })
+  placeSeats()
 }
 
 function applySnap(data) {
@@ -657,7 +742,10 @@ function dockBtn(opt, cls, lines, aria) {
 function paintDock(data) {
   dock.replaceChildren()
   dockLegal = []
-  if (!data || data.phase !== 'acting' || busy) return
+  if (!data || data.phase !== 'acting' || busy) {
+    placeSeats()
+    return
+  }
   const hero = data.seats[0]
   const fold = data.legal.find((o) => o.action === 0)
   const call = data.legal.find((o) => o.action === 1)
@@ -682,6 +770,7 @@ function paintDock(data) {
   dock.append(main)
   if (!raises.length && !allin) {
     fitDock()
+    placeSeats()
     return
   }
   const sizes = document.createElement('div')
@@ -699,10 +788,15 @@ function paintDock(data) {
   if (allin) addSize(allin, 'allin')
   dock.append(sizes)
   fitDock()
+  placeSeats()
 }
 
 function fitDock() {
   if (!dock.childElementCount) return
+  if (compact()) {
+    dock.style.minHeight = ''
+    return
+  }
   const h = Math.ceil(dock.getBoundingClientRect().height)
   dock.style.minHeight = Math.max(h, parseFloat(dock.style.minHeight) || 0) + 'px'
 }
@@ -855,12 +949,14 @@ function showLobby() {
   seatsEl.replaceChildren()
   betsEl.replaceChildren()
   stopFx()
+  syncCompact()
 }
 
 function showArena() {
   lobby.classList.add('hidden')
   arena.classList.remove('hidden')
   finale.classList.add('hidden')
+  syncCompact()
 }
 
 function showFinale(data) {
@@ -1052,11 +1148,16 @@ document.addEventListener('keydown', (e) => {
 })
 
 addEventListener('resize', () => {
+  syncCompact()
   placeSeats()
   dock.style.minHeight = ''
   fitDock()
   if (snap) $('formatLabel').textContent = formatName(snap.mode)
 })
+
+new ResizeObserver(() => {
+  if (!arena.classList.contains('hidden')) placeSeats()
+}).observe($('felt'))
 
 
 window.tiltroomReady = () => {
@@ -1065,4 +1166,5 @@ window.tiltroomReady = () => {
 }
 
 showReleases()
+syncCompact()
 dust()

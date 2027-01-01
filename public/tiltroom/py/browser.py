@@ -2,15 +2,18 @@ import json
 
 import numpy as np
 
-from table import Session
+from table import CFG, Session
 
 SESSION = None
 RNG = np.random.default_rng()
-CHECKPOINT = 'v3-challenger-600'
+CHECKPOINT = 'v4-both-42261'
+OBS_DIM = 256
 
 
 def start(mode):
     global SESSION
+    if OBS_DIM:
+        CFG.OBS_DIM = int(OBS_DIM)
     SESSION = Session(mode, browser=True, checkpoint=CHECKPOINT, rng=RNG)
     SESSION.start_hand()
     return json.dumps(SESSION.snapshot())

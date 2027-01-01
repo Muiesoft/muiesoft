@@ -1,5 +1,6 @@
 html, body {
   min-height: 100%;
+  height: 100%;
   margin: 0;
 }
 
@@ -971,14 +972,28 @@ html, body {
 }
 
 @media (max-width: 760px) {
-  #tiltroom { height: 100%; overflow: hidden; }
   #tiltroom .modes { grid-template-columns: 1fr; width: min(360px, 100%); }
-  #tiltroom .lobby { padding: 72px 18px 28px; }
-  #tiltroom .lede { margin-bottom: 28px; }
-  #tiltroom .arena {
-    padding: 12px 10px 8px;
+}
+
+@media (max-width: 760px), (max-height: 500px) {
+  #tiltroom { height: 100%; overflow: hidden; }
+  #tiltroom .lobby {
     height: 100dvh;
     min-height: 0;
+    overflow: auto;
+    justify-content: flex-start;
+    padding: max(64px, calc(env(safe-area-inset-top) + 48px)) 18px max(24px, env(safe-area-inset-bottom));
+  }
+  #tiltroom .lede { margin-bottom: 22px; }
+  #tiltroom .arena {
+    padding: max(8px, env(safe-area-inset-top)) 10px max(6px, env(safe-area-inset-bottom));
+    height: 100dvh;
+    min-height: 0;
+    min-width: 0;
+    max-width: 100%;
+    overflow: hidden;
+    grid-template-rows: auto minmax(0, 1fr) auto auto auto;
+    gap: 4px;
   }
   #tiltroom .hud {
     grid-template-columns: 1fr auto;
@@ -986,18 +1001,28 @@ html, body {
       "leave mute"
       "mid pot";
     padding-right: 0;
-    gap: 8px 10px;
+    gap: 6px 10px;
     min-height: 36px;
   }
   #tiltroom #leave { grid-area: leave; justify-self: start; }
+  #tiltroom .hud .mute {
+    position: static;
+    grid-area: mute;
+    justify-self: end;
+    top: auto;
+    right: auto;
+  }
   #tiltroom .hud-mid {
     grid-area: mid;
     justify-content: flex-start;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
     gap: 6px 8px;
     font-size: 10px;
     letter-spacing: 0.06em;
+    min-width: 0;
+    overflow: hidden;
   }
+  #tiltroom .hud-mid span { white-space: nowrap; }
   #tiltroom .hud-mid span + span::before { margin-right: 8px; }
   #tiltroom .hud-pot {
     grid-area: pot;
@@ -1011,30 +1036,31 @@ html, body {
     flex-direction: column;
     min-height: 0;
   }
-  #tiltroom .log {
-    align-self: stretch;
-    width: 100%;
-    min-height: 62px;
-    max-height: 62px;
-    margin: 0 0 4px;
-    padding: 8px 12px;
-    border-radius: 14px;
-  }
-  #tiltroom .log::before { display: none; }
+  #tiltroom .log { display: none; }
   #tiltroom .felt {
     width: 100%;
     height: auto;
     flex: 1;
-    min-height: 280px;
+    min-height: 0;
+    overflow: hidden;
   }
-  #tiltroom .rail { inset: 16% 5%; border-width: 7px; }
-  #tiltroom .status { font-size: 13px; padding: 2px 4px; min-height: 41px; }
-  #tiltroom .seat { width: 104px; }
-  #tiltroom .hole { min-height: 52px; margin-bottom: 7px; gap: 4px; }
-  #tiltroom .seat:not(.hero) .hole { min-height: 48px; }
+  #tiltroom .rail { inset: 14% 4%; border-width: 7px; }
+  #tiltroom .status {
+    font-size: 12px;
+    padding: 0 4px;
+    min-height: 18px;
+    max-height: 18px;
+    line-height: 18px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  #tiltroom .seat { width: var(--seat, 104px); }
+  #tiltroom .hole { min-height: var(--ch, 46px); margin-bottom: 5px; gap: 4px; }
+  #tiltroom .seat:not(.hero) .hole { min-height: var(--ch, 46px); }
   #tiltroom .plate {
-    min-width: 84px;
-    padding: 4px 8px;
+    min-width: 78px;
+    padding: 3px 8px;
     flex-direction: row;
     align-items: baseline;
     justify-content: center;
@@ -1043,37 +1069,105 @@ html, body {
   }
   #tiltroom .plate b { font-size: 10px; }
   #tiltroom .plate span { font-size: 11px; }
-  #tiltroom .bubble { font-size: 10px; min-height: 18px; margin-bottom: 5px; padding: 2px 8px; }
-  #tiltroom .bubble:empty { visibility: hidden; }
-  #tiltroom .card, #tiltroom .card.sm, #tiltroom .slot { width: 32px; height: 46px; }
+  #tiltroom .bubble { display: none; }
+  #tiltroom .card, #tiltroom .card.sm, #tiltroom .slot { width: var(--cw, 32px); height: var(--ch, 46px); }
   #tiltroom .card .rank, #tiltroom .card.sm .rank { font-size: 11px; }
   #tiltroom .card .rank.wide, #tiltroom .card.sm .rank.wide { font-size: 10px; }
   #tiltroom .card .suit, #tiltroom .card.sm .suit { font-size: 13px; }
   #tiltroom .face { padding: 4px 5px; }
   #tiltroom .face .pip { display: none; }
-  #tiltroom .mute { top: 12px; right: 10px; }
-  #tiltroom .dock { min-height: 206px; gap: 6px; flex-direction: column; padding: 0; border: 0; background: none; }
-  #tiltroom .dock-main, #tiltroom .dock-sizes { gap: 6px; }
+  #tiltroom .mute { top: max(12px, env(safe-area-inset-top)); right: max(10px, env(safe-area-inset-right)); }
+  #tiltroom .dock { min-height: 0; min-width: 0; max-width: 100%; gap: 6px; flex-direction: column; padding: 0; border: 0; background: none; }
+  #tiltroom .dock-main, #tiltroom .dock-sizes { gap: 6px; min-width: 0; max-width: 100%; }
   #tiltroom .dock-main { padding-right: 0; border-right: 0; }
-  #tiltroom .dock button { min-width: 70px; padding: 5px 7px 4px; }
-  #tiltroom .dock button.call { min-width: 96px; }
-  #tiltroom .dock button.raise, #tiltroom .dock button.allin { min-width: 78px; }
+  #tiltroom .dock-sizes {
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    overflow-x: auto;
+    width: 100%;
+    padding-bottom: 2px;
+    scrollbar-width: thin;
+  }
+  #tiltroom .dock-sizes button { flex: 0 0 auto; }
+  #tiltroom .dock button { min-width: 64px; padding: 5px 7px 4px; }
+  #tiltroom .dock button.call { min-width: 88px; }
+  #tiltroom .dock button.raise, #tiltroom .dock button.allin { min-width: 70px; }
   #tiltroom .dock button .verb { font-size: 10px; }
   #tiltroom .dock button strong { font-size: 15px; }
-  #tiltroom .dock button .to { font-size: 10px; }
-  #tiltroom .made { font-size: 10px; }
+  #tiltroom .dock button .to, #tiltroom .dock button .sub { font-size: 10px; }
+  #tiltroom .made { font-size: 10px; min-height: 12px; margin-top: 2px; }
   #tiltroom .keys { display: none; }
-  #tiltroom .pot-chip { top: 40%; font-size: 12px; padding: 2px 9px 3px; }
-  #tiltroom .board { top: 51%; gap: 5px; min-height: 46px; }
+  #tiltroom .pot-chip { top: 36%; font-size: 12px; min-width: 54px; padding: 2px 9px 3px; }
+  #tiltroom .board { top: 50%; gap: 3px; min-height: var(--ch, 46px); }
   #tiltroom .bet { font-size: 10px; padding: 1px 7px; }
   #tiltroom .dealer { width: 16px; height: 16px; font-size: 9px; line-height: 14px; top: -6px; right: -6px; }
-  #tiltroom .pot-chip { min-width: 54px; padding: 2px 9px 3px; }
   #tiltroom .pot-chip::before { font-size: 7px; }
   #tiltroom .bet::before { width: 6px; height: 6px; }
 }
 
-@media (max-width: 340px) {
-  #tiltroom .status { min-height: 59px; }
+@media (max-width: 760px) and (min-height: 640px) {
+  #tiltroom .lobby { justify-content: center; }
+}
+
+@media (max-width: 360px) {
+  #tiltroom .hud-mid { font-size: 9px; letter-spacing: 0.02em; gap: 4px 6px; }
+  #tiltroom .hud-mid span + span::before { margin-right: 6px; }
+}
+
+@media (max-width: 760px) and (max-height: 700px) {
+  #tiltroom .lobby { padding-top: max(52px, env(safe-area-inset-top)); }
+  #tiltroom .lobby h1 { font-size: clamp(36px, 8vh, 52px); margin-top: 8px; }
+  #tiltroom .lede { margin: 8px 0 14px; }
+  #tiltroom .mode { padding: 16px 18px; }
+  #tiltroom .mode strong { font-size: 26px; margin-bottom: 4px; }
+  #tiltroom .sit { margin-top: 16px; }
+}
+
+@media (max-height: 500px) {
+  #tiltroom .lobby { padding-top: max(48px, env(safe-area-inset-top)); }
+  #tiltroom .lobby h1 { font-size: clamp(28px, 9vh, 52px); margin-top: 6px; letter-spacing: 0.1em; }
+  #tiltroom .lede { margin: 6px 0 12px; }
+  #tiltroom .mode { padding: 12px 16px; border-radius: 18px; }
+  #tiltroom .mode strong { font-size: 22px; margin-bottom: 4px; }
+  #tiltroom .sit { margin-top: 12px; padding: 10px 22px; }
+  #tiltroom .arena { padding: max(4px, env(safe-area-inset-top)) 8px max(4px, env(safe-area-inset-bottom)); gap: 2px; }
+  #tiltroom .hud { min-height: 28px; gap: 4px 8px; }
+  #tiltroom .ghost, #tiltroom .hud .mute { padding: 4px 10px; font-size: 11px; }
+  #tiltroom .status { min-height: 16px; max-height: 16px; line-height: 16px; font-size: 11px; }
+  #tiltroom .dock {
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: stretch;
+    gap: 4px;
+  }
+  #tiltroom .dock-main { flex: 0 0 auto; }
+  #tiltroom .dock-sizes { flex: 1; width: auto; }
+  #tiltroom .dock button { min-width: 52px; padding: 3px 6px; border-radius: 10px; }
+  #tiltroom .dock button.call { min-width: 64px; }
+  #tiltroom .dock button.raise, #tiltroom .dock button.allin { min-width: 56px; }
+  #tiltroom .dock button .verb { font-size: 9px; }
+  #tiltroom .dock button strong { font-size: 13px; }
+  #tiltroom .dock button .to, #tiltroom .dock button .sub { display: none; }
+  #tiltroom .banner { min-height: 0; }
+  #tiltroom .bubble { display: none; }
+  #tiltroom .made { display: none; }
+  #tiltroom .hole { margin-bottom: 2px; }
+  #tiltroom .plate { padding: 2px 6px; }
+  #tiltroom .rail { inset: 10% 3%; border-width: 5px; }
+  #tiltroom .pot-chip { top: 36%; }
+  #tiltroom .board { top: 52%; }
+}
+
+@media (max-height: 500px) and (min-width: 560px) {
+  #tiltroom .hud {
+    grid-template-columns: auto 1fr auto auto;
+    grid-template-areas: "leave mid pot mute";
+  }
+  #tiltroom .modes {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    width: min(640px, 100%);
+  }
+  #tiltroom .lobby { justify-content: center; }
 }
 
 @media (prefers-reduced-motion: reduce) {
